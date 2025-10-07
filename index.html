@@ -7,283 +7,162 @@
 </head>
 <body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f5f7fa; margin: 0; ">
 
-    <!-- Header section -->
-    <div style="margin-bottom: 30px;">
-        <header style="background-color: #2699c6; padding: 1vh 10vw; display: flex; justify-content: space-between; align-items: center;">
-            <h1 style="margin: 0px; font-size: 30px; color: white;"><strong>FAQ Template</strong></h1>
-            <img src="onja logo.png" alt="Logo" style="height: 60px;"/>
-        </header>
-    </div>
-    <!-- -->
-  
-    <!-- Main section -->
-    <div style="max-width: 800px; margin: auto; padding-bottom: 50px;">
-        <ul style="list-style: none; padding: 0 1vw; margin: 0;">
-
-            <!-- Question & Answer -->
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            What is the difference between an id and class? <span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            IDs style a single element while classes are meant for groups needing similar styling.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            What is BFC?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Block Formatting Context (BFC) is an area that contains inner floats and excludes external ones, used to lay out child elements according to block layout rules.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            What is TLA?
-                            <span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            CSS, FAQ, and TLA are all examples of TLAs—Three Letter Abbreviations.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            Why does this class say warning/alert/error?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Use explicit names like #warning or #success for better readability when styling alerts and statuses.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-
-            
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            Does the order of the rules and properties matter?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            CSS follows a top-down cascade, so rule order matters; later rules override earlier ones, though property order inside a rule doesn't.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            Do we need to copy the styles into the HTML file or link it?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Styles should be linked, not copied, to maintain clean and readable code.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-
-            <!-- From here is just a sample question I have repeated-->
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                    <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                        What is BFC?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                    </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Block Formatting Context (BFC) is an area that contains inner floats and excludes external ones, used to lay out child elements according to block layout rules.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            What is BFC?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Block Formatting Context (BFC) is an area that contains inner floats and excludes external ones, used to lay out child elements according to block layout rules.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            What is BFC?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Block Formatting Context (BFC) is an area that contains inner floats and excludes external ones, used to lay out child elements according to block layout rules.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            What is BFC?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Block Formatting Context (BFC) is an area that contains inner floats and excludes external ones, used to lay out child elements according to block layout rules.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            What is BFC?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Block Formatting Context (BFC) is an area that contains inner floats and excludes external ones, used to lay out child elements according to block layout rules.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-            <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; box-shadow: 0 10px 10px rgba(0,0,0,0.05); overflow: hidden;">
-                <label style="display: block; cursor: pointer;">
-                    <input type="checkbox" style="display: none;" 
-                    onchange="this.nextElementSibling.nextElementSibling.style.maxHeight = this.checked ? '500px' : '0'; 
-                            this.nextElementSibling.nextElementSibling.style.paddingTop = this.checked ? '0.8rem' : '0'; 
-                            this.nextElementSibling.querySelector('span').textContent = this.checked ? '−' : '+';">
-                    
-                    <div style="padding: 1.2rem 1rem; position: relative;">
-                        <p style="margin: 0; font-size: 1rem; font-weight: bold; color: #333; display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
-                            What is BFC?<span style="min-width: 24px; text-align: right; font-size: 1.5rem; color: #888;">+</span>
-                        </p>
-                    </div>
-
-                    <div style="max-height: 0; overflow: hidden; color: #383838; transition: all 0.4s ease;">
-                        <p style="margin: 0 1rem 1rem 1rem; font-size: 0.98rem;">
-                            Block Formatting Context (BFC) is an area that contains inner floats and excludes external ones, used to lay out child elements according to block layout rules.
-                        </p>
-                    </div>
-                </label>
-            </li>
-
-
-            <!-- Add more FAQ items similarly -->
-
-
-        </ul>
+    <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f5f7fa; margin: 0;">
+        <div style="margin-bottom: 30px;">
+            <header style="background-color: #2699c6; padding: 1vh 9vw; display: flex; justify-content: space-between; align-items: center;">
+                <h1 style="margin: 0; font-size: 30px; color: white; flex: 1;"><strong>CSS FAQ</strong></h1>
+                <div class="logo" style="flex-shrink: 0;"><img style="height: 40px; width: auto;" src="onja logo.png" alt="Onja Logo" /></div>
+            </header>
+        </div>
+        <div style="max-width: 800px; margin: auto; padding-bottom: 50px;">
+            <ul style="list-style: none; padding: 0 1vw; margin: 0;">
+                <ul style="list-style: none; padding: 0 1vw; margin: 0;">
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">What is CSS?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Cascading Style Sheets are responsible for the layout and styling of HTML web pages.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">What is TLA?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>CSS, FAQ, and TLA are all examples of TLAs&mdash;Three Letter Abbreviations.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">What is BFC?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Block Formatting Context (BFC) is an area that contains inner floats and excludes external ones, used to lay out child elements according to block layout rules.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">What is the difference between an id and class?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>IDs style a single element while classes are meant for groups needing similar styling.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Why does this class say warning/alert/error?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Use explicit names like <code>#warning</code> or <code>#success</code> for better readability when styling alerts and statuses.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Does the order of the rules and properties matter?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>CSS follows a top-down cascade, so rule order matters; later rules override earlier ones, though property order inside a rule doesn't.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Do we need to copy the styles into the HTML file or link it?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Styles should be linked, not copied, to maintain clean and readable code.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Can you make a block element (like &lt;p&gt;) an inline element?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>You can set a block-level element to display inline, but nesting them inside inline elements can cause layout issues.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">How do I restore a property to its default value?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Use the value <code>initial</code> to reset a property to its default.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Why is my CSS not rendering at all?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Check the file path to the linked CSS&mdash;this is often the issue when styles don't load.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Can I assign multiple classes to an element and how?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Yes&mdash;use a space-separated list in the class attribute to apply multiple classes.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">What influences the size of em / rem?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span><code>em</code> is relative to its parent or the element&rsquo;s font size, while <code>rem</code> is based on the root element&rsquo;s size.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Can you customize the border color?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Yes&mdash;you can change the default black border by setting a custom color in the border property.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">How do you know what value to use for a certain color?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Use Google or a color picker tool to find the RGB or Hex values you want to apply.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">What are the different ways to set a color for a property?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>You can use RGB (like <code>rgb(255,100,55)</code>) or hexadecimal (like <code>#FF33A4</code>) values to define colors.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Can you put a shadow under a photo?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Yes&mdash;a <code>box-shadow</code> adds a rectangular shadow, while <code>drop-shadow</code> conforms to the image shape, but be careful with backgrounds.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Can you create a template to align elements to certain parts of the screen?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Yes&mdash;position elements using keywords like top, bottom, left, right, or middle to align by screen percentages such as 0%, 50%, or 100%.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Should I use pixels or percentages for image widths?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Percentages scale with screen size and are responsive, while pixel widths remain fixed regardless of screen size.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Do I need to style all the contents of a grid separately?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>No&mdash;wrap repeating grid content in a div with a shared class and style the class.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">How do I count the sections of a grid?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Start from the edge of the screen and count each column to define your grid layout.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">How do I create a custom property?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Use two dashes like <code>--primary-color</code> to define a variable, and access it with <code>var(--primary-color)</code>.</p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">I didn&rsquo;t set a font size for the &lt;li&gt; tag, why did the font size change?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Font sizes are inherited from parent elements like <code>&lt;ul&gt;</code> or <code>&lt;ol&gt;</code></p>
+                        </details>
+                    </li>
+                    <li style="background: #fff; margin-bottom: 10px; border-radius: 8px; overflow: hidden; list-style: none;">
+                        <details style="padding: 0;">
+                            <summary style="margin: 0; font-size: 1rem; color: #000; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2vh 1vw; cursor: pointer;">Why aren&rsquo;t my style rules working properly?</summary>
+                            <p style="padding: 0.8rem 1rem 1rem 1rem; color: #333; font-size: 0.98rem;"><span style="color: blue;">Answer: </span>Issues may be caused by specificity conflicts, inherited styles, rule order, or shorthand omissions. Specificity hierarchy: inline styles &gt; IDs &gt; classes &gt; elements.</p>
+                        </details>
+                    </li>
+                </ul>
+            </ul>
+        </div>
+        <div>
+            <footer style="background-color: #113c4c; position: fixed; left: 0; right: 0; padding: 10px; text-align: center; color: white;">
+                <p style="margin: 0; font-size: 14px;">&copy; 2025 Onja's CSS FAQ</p>
+            </footer>
+        </div>
     </div>
     <div>
         <footer style="background-color: #113c4c; position: fixed; bottom: 0; left: 0; right: 0; padding: 10px; text-align: center; color: white;">
